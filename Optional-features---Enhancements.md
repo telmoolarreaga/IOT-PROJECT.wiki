@@ -1,5 +1,3 @@
-# Optional features / Enhancements
-
 This page lists additional functionalities or potential improvements for the Smart Study Spot system.
 
 ## Current enhancements
