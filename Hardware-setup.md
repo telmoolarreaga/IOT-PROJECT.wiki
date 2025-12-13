@@ -1,5 +1,3 @@
-# Hardware setup
-
 The Smart Study Spot system uses the following sensors for each desk:
 
 - **Distance sensor (ultrasonic):** detects the presence of a person in front of the desk.
