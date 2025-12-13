@@ -1,5 +1,3 @@
-# References / Links
-
 Here are some useful resources and documentation used in the Smart Study Spot project:
 
 - [Grove Base Kit Documentation](https://wiki.seeedstudio.com/Grove_Base_Kit_for_Raspberry_Pi/)
