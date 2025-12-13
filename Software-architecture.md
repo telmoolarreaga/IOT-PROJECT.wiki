@@ -1,5 +1,3 @@
-# Software architecture
-
 The Smart Study Spot software runs on a Raspberry Pi and reads data from the sensors in real time.
 
 ## Main components
