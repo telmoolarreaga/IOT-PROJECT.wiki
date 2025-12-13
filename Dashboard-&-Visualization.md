@@ -1,5 +1,3 @@
-# Dashboard & Visualization
-
 The Grafana dashboard displays the real-time occupancy data collected by the Smart Study Spot system.
 
 ## Dashboard panels
