@@ -1,5 +1,3 @@
-# Deployment / How to Run
-
 This page explains how to set up and run the Smart Study Spot project.
 
 ## Requirements
