@@ -1,7 +1,3 @@
-Welcome to the IOT-PROJECT wiki!
-
-# Home
-
 Smart Study Spot is an IoT project developed at the University of Deusto to monitor and visualize the real-time occupancy of shared study desks on campus. 
 
 The goal is to help students find available study spaces quickly and provide administrators with data about space usage.
