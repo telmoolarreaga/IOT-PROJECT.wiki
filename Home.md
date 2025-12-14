@@ -4,12 +4,3 @@ The goal is to help students find available study spaces quickly and provide adm
 
 This Wiki contains detailed documentation on the hardware setup, software architecture, deployment, dashboard visualization, and optional features.
 
-
-
-## Documentation Sections
-
-- [Occupancy Logic](Occupancy_Logic)  
-- [System Architecture](System_Architecture)  
-- [Data Flow](Data_Flow)  
-- [Configuration Guide](Configuration_Guide)  
-- [Grafana Dashboard](Grafana_Dashboard)
